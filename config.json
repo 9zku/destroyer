@@ -1,0 +1,11 @@
+{
+  "token": "",
+  "message": "# @everyone this shit just got nuked...",
+  "channel_name": "nuked",
+  "new_server_name": "Nuked Server",
+  "change_notification": true,
+  "add_admin": false,
+  "category_amount": 1,
+  "channels_per_category": 10,
+  "voice_channel_amount": 1
+}
